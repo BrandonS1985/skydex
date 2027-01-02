@@ -22386,6 +22386,10 @@
       "at": "2026-12-31T09:58:55Z",
       "sha": "d04a271"
     },
+    "j0821-2348-changing-look-agn-xray/desi-quasar-check": {
+      "at": "2027-01-02T16:18:29Z",
+      "sha": "08278bc"
+    },
     "j1013-0148/projection-test": {
       "at": "2026-12-20T12:45:56Z",
       "sha": "8e4b37f"
@@ -33858,7 +33862,8 @@
     "6893": "/tic-93316328-triple#followup-third-star-confirmed-planning-clock-is-off",
     "6894": "/uranus-subaru-2008-2024",
     "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check",
-    "6896": "/six-published-orbit-tilts-against-gaia-dr4#followup-tilts-from-2005"
+    "6896": "/six-published-orbit-tilts-against-gaia-dr4#followup-tilts-from-2005",
+    "6898": "/j0821-2348-changing-look-agn-xray#followup-desi-quasar-check"
   },
   "verifications": {
     "jws059": [
