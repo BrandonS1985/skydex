@@ -16,6 +16,10 @@
       "at": "2026-12-13T21:46:05Z",
       "sha": "4e40e8c"
     },
+    "2000-co114": {
+      "at": "2027-01-02T14:27:12Z",
+      "sha": "cf928bf"
+    },
     "2003-qd112-not-uranus-quasi-satellite": {
       "at": "2026-12-15T02:52:31Z",
       "sha": "5a3da66"
@@ -33663,7 +33667,8 @@
     "6846": "/fourteen-stars-with-deep-or-repeated-fadings",
     "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488",
     "6848": "/cfht-d4tnoa",
-    "6850": "/c087xf5-active-candidate"
+    "6850": "/c087xf5-active-candidate",
+    "6851": "/2000-co114"
   },
   "verifications": {
     "jws059": [
