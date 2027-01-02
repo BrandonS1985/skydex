@@ -9756,6 +9756,10 @@
       "at": "2026-12-14T14:48:21Z",
       "sha": "f3d5f0e"
     },
+    "lofar-sharp-images-candidate-hosts": {
+      "at": "2027-01-02T14:29:40Z",
+      "sha": "dce9883"
+    },
     "lola-orbit-9124": {
       "at": "2026-12-29T13:38:40Z",
       "sha": "99f9855"
@@ -33668,7 +33672,11 @@
     "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488",
     "6848": "/cfht-d4tnoa",
     "6850": "/c087xf5-active-candidate",
-    "6851": "/2000-co114"
+    "6851": "/2000-co114",
+    "6852": "/lofar-sharp-images-candidate-hosts",
+    "6853": "/hipparcos-bent-paths-gaia-dr4",
+    "6854": "/slowpokes-ii-pairs-gaia-dr4",
+    "6855": "/wrong-equinox-star-tables"
   },
   "verifications": {
     "jws059": [
