@@ -24690,6 +24690,10 @@
       "at": "2026-12-27T04:18:47Z",
       "sha": "7bf2bec"
     },
+    "tic-93316328-triple/third-star-confirmed-planning-clock-is-off": {
+      "at": "2027-01-02T16:08:40Z",
+      "sha": "3e977dd"
+    },
     "tic-93546001-eclipse-source/two-near-twins-and-a-third-star": {
       "at": "2026-12-28T14:01:44Z",
       "sha": "2f611a5"
@@ -33842,7 +33846,8 @@
     "6887": "/double-stars-1985-gaia-dr4",
     "6888": "/makemake-mk2-mutual-events",
     "6889": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-eclipse-astrometry",
-    "6890": "/dp1054-large-tno-2017-2021"
+    "6890": "/dp1054-large-tno-2017-2021",
+    "6893": "/tic-93316328-triple#followup-third-star-confirmed-planning-clock-is-off"
   },
   "verifications": {
     "jws059": [
