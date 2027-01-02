@@ -16648,6 +16648,10 @@
       "at": "2026-12-31T21:51:59Z",
       "sha": "229f97c"
     },
+    "toi-347-b-weight-checked": {
+      "at": "2027-01-02T11:30:08Z",
+      "sha": "e18527c"
+    },
     "toi-3879-b": {
       "at": "2026-12-20T19:03:57Z",
       "sha": "4f20360"
@@ -33418,7 +33422,12 @@
     "6790": "/close-star-pairs-gaia-dr4-speeds-tess",
     "6791": "/tic-256563947-period-correction#followup-the-timing-errors-are-real-a-third-star",
     "6792": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path",
-    "6793": "/eso-schmidt-plate-log-dates"
+    "6793": "/eso-schmidt-plate-log-dates",
+    "6794": "/toi-4262-b-weighed",
+    "6795": "/toi-347-b-weight-checked",
+    "6796": "/toi-6440-b-weighed",
+    "6797": "/toi-6409-b-weighed",
+    "6798": "/toi-6596-b-weighed"
   },
   "verifications": {
     "jws059": [
