@@ -24406,6 +24406,10 @@
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
     },
+    "tic-328034754-disappearing-eclipses/eclipses-of-2026-are-late-not-shallow": {
+      "at": "2027-01-02T15:32:43Z",
+      "sha": "138d7cc"
+    },
     "tic-330951195-planet-candidate/false-positive-blended-eclipsing-binary": {
       "at": "2026-12-28T22:55:14Z",
       "sha": "07d162f"
@@ -33820,7 +33824,8 @@
     "6879": "/dso1025-tilted-tno-near-3-2-resonance-2017-2021#followup-found-in-2013-and-locked-in-3-2",
     "6880": "/annwn#followup-five-four-lock-ten-million-years",
     "6881": "/zoe-pf#followup-ten-million-year-run",
-    "6882": "/shcg009-subaru-decam-detached-tno#followup-which-nights-decide-the-class"
+    "6882": "/shcg009-subaru-decam-detached-tno#followup-which-nights-decide-the-class",
+    "6883": "/tic-328034754-disappearing-eclipses#followup-eclipses-of-2026-are-late-not-shallow"
   },
   "verifications": {
     "jws059": [
