@@ -964,6 +964,10 @@
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
     },
+    "beers-2000-types-gaia-dr4": {
+      "at": "2027-01-02T16:19:43Z",
+      "sha": "67badba"
+    },
     "ben-verga-saturn-latitude": {
       "at": "2026-12-27T18:51:27Z",
       "sha": "892d936"
@@ -33859,6 +33863,7 @@
     "6888": "/makemake-mk2-mutual-events",
     "6889": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-eclipse-astrometry",
     "6890": "/dp1054-large-tno-2017-2021",
+    "6891": "/beers-2000-types-gaia-dr4",
     "6893": "/tic-93316328-triple#followup-third-star-confirmed-planning-clock-is-off",
     "6894": "/uranus-subaru-2008-2024",
     "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check",
