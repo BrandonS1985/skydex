@@ -1012,6 +1012,10 @@
       "at": "2026-12-11T02:07:53Z",
       "sha": "efd1532"
     },
+    "boyajian-zero-ir-dippers-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
+    },
     "bps-cs-22956-0094-clock": {
       "at": "2026-12-10T18:42:40Z",
       "sha": "8e8daa1"
@@ -4368,6 +4372,10 @@
       "at": "2026-12-29T17:25:09Z",
       "sha": "d189011"
     },
+    "failed-sn-neowise-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
+    },
     "fairall-0867-changing-look-sy19-to-sy12": {
       "at": "2026-12-20T13:36:51Z",
       "sha": "4656671"
@@ -4455,6 +4463,10 @@
     "fermi-4fgl-dr4-antistar-candidates": {
       "at": "2026-12-09T21:40:24Z",
       "sha": "8c61c7b"
+    },
+    "fermi-4fgl-spider-pulsars-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
     },
     "fermi-4fgl-xray-radio-ir-crossover-law": {
       "at": "2026-12-27T21:36:47Z",
@@ -6236,6 +6248,10 @@
       "at": "2026-12-16T20:33:14Z",
       "sha": "48fa72f"
     },
+    "gaia-dr4-d6-hvs-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
+    },
     "gaia-dr4-dark-1507664470155950464": {
       "at": "2026-12-10T17:52:42Z",
       "sha": "33b3262"
@@ -7028,6 +7044,10 @@
       "at": "2026-12-13T13:52:11Z",
       "sha": "8a1d0f2"
     },
+    "gaia-dr4-technosignature-swarm-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
+    },
     "gaia-dr4-tess-186-eclipsing-pairs": {
       "at": "2026-12-28T06:00:53Z",
       "sha": "3c08e86"
@@ -7487,6 +7507,10 @@
     "gas-without-stars-fast-list-60-dwarf-galaxies": {
       "at": "2026-12-28T00:08:20Z",
       "sha": "964a649"
+    },
+    "gated-bh-wormhole-siphons-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
     },
     "gavo-usnob-945-misdated-plates": {
       "at": "2026-12-29T08:58:09Z",
@@ -9779,6 +9803,10 @@
     "lp-890-9-c-jwst-prism": {
       "at": "2026-12-09T18:32:35Z",
       "sha": "9f43bb3"
+    },
+    "lprt-wd-binary-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
     },
     "lroc-nac-skylight-upper-limit-2026": {
       "at": "2026-12-30T15:49:07Z",
@@ -14164,6 +14192,10 @@
       "at": "2026-12-15T08:34:55Z",
       "sha": "11657df"
     },
+    "sdss-j141036-repeat-mir-flare-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
+    },
     "sdss-j152808-213846": {
       "at": "2026-12-10T18:16:11Z",
       "sha": "edfd802"
@@ -14855,6 +14887,10 @@
     "stellar-flare-fading-law": {
       "at": "2026-12-29T15:25:02Z",
       "sha": "20f0fe1"
+    },
+    "stellar-merger-precursor-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
     },
     "stony-asteroid-size-color": {
       "at": "2026-12-24T08:00:59Z",
@@ -16908,6 +16944,10 @@
       "at": "2027-01-01T15:39:34Z",
       "sha": "3e16060"
     },
+    "twin-novae-star-engineering-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
+    },
     "twin-red-dwarfs-future-flyby": {
       "at": "2026-12-27T06:50:55Z",
       "sha": "2a91afb"
@@ -18111,6 +18151,10 @@
     "wd-photometric-periods-four-wd-binaries": {
       "at": "2026-12-19T10:57:37Z",
       "sha": "8b7336f"
+    },
+    "wd-planetary-destruction-null-2027": {
+      "at": "2027-01-02T12:46:43Z",
+      "sha": "e9977b1"
     },
     "wdj0042-5753-rapid-modulation": {
       "at": "2026-12-16T04:45:27Z",
@@ -23557,6 +23601,10 @@
     "short-cycles-in-three-red-stars/tess-breaks-the-daily-alias": {
       "at": "2026-12-30T06:50:55Z",
       "sha": "19629a0"
+    },
+    "simbad-measurement-table-faults/proper-motions-four-papers": {
+      "at": "2027-01-02T12:46:37Z",
+      "sha": "95fd36a"
     },
     "six-bright-dwarf-and-extreme-tnos-decam-cfht/lk15-decam-2018": {
       "at": "2026-12-25T00:30:28Z",
@@ -33470,7 +33518,10 @@
     "6810": "/tic-845715917-eclipse-characterization#followup-gaia-shows-which-star-is-eclipsed",
     "6811": "/j1439-0042-radio-fading",
     "6812": "/toi-347-b-weight-checked",
-    "6813": "/tic-26692196-orange-dwarf-eclipsing-pair"
+    "6813": "/tic-26692196-orange-dwarf-eclipsing-pair",
+    "6814": "/boyajian-zero-ir-dippers-null-2027",
+    "6815": "/simbad-measurement-table-faults#followup-proper-motions-four-papers",
+    "6816": "/wrong-equinox-star-tables"
   },
   "verifications": {
     "jws059": [
