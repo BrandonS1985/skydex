@@ -23838,6 +23838,10 @@
       "at": "2026-12-18T20:57:21Z",
       "sha": "8146de2"
     },
+    "tess-four-eclipsing-binaries-gaia-dr4/all-sectors-and-gaia-speeds": {
+      "at": "2027-01-02T12:59:26Z",
+      "sha": "d2c5e4b"
+    },
     "tess-gaia-dr4-double-self-lensing-candidates/tic63082902-differential-eclipse": {
       "at": "2026-12-26T20:34:07Z",
       "sha": "6f3b8d6"
@@ -33542,7 +33546,8 @@
     "6818": "/toi-4103-hidden-companion",
     "6819": "/toi-5241-b-mass",
     "6820": "/neid-five-giants-weighed",
-    "6821": "/jupiter-forty-one-moon-candidates"
+    "6821": "/jupiter-forty-one-moon-candidates",
+    "6822": "/tess-four-eclipsing-binaries-gaia-dr4#followup-all-sectors-and-gaia-speeds"
   },
   "verifications": {
     "jws059": [
