@@ -20802,6 +20802,10 @@
       "at": "2027-01-02T15:21:47Z",
       "sha": "d6fac35"
     },
+    "gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple/tic12431632-eclipse-astrometry": {
+      "at": "2027-01-02T15:43:06Z",
+      "sha": "da4e043"
+    },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -33836,7 +33840,8 @@
     "6883": "/tic-328034754-disappearing-eclipses#followup-eclipses-of-2026-are-late-not-shallow",
     "6884": "/hidden-third-stars-close-pairs",
     "6887": "/double-stars-1985-gaia-dr4",
-    "6888": "/makemake-mk2-mutual-events"
+    "6888": "/makemake-mk2-mutual-events",
+    "6889": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-eclipse-astrometry"
   },
   "verifications": {
     "jws059": [
