@@ -33434,7 +33434,11 @@
     "6798": "/toi-6596-b-weighed",
     "6799": "/eso-schmidt-plate-log-dates",
     "6800": "/close-star-pairs-gaia-dr4-speeds-tess",
-    "6801": "/tic-26692196-orange-dwarf-eclipsing-pair#followup-eclipses-run-early-and-late-with-gaias-orbit"
+    "6801": "/tic-26692196-orange-dwarf-eclipsing-pair#followup-eclipses-run-early-and-late-with-gaias-orbit",
+    "6802": "/eso-schmidt-plate-log-dates",
+    "6803": "/ec-19249-7343-white-dwarf-19-parsecs",
+    "6804": "/euclid-j084559-655944-dwarf-galaxy-candidate",
+    "6805": "/euclid-j095207-684339-nearby-dwarf-galaxy"
   },
   "verifications": {
     "jws059": [
