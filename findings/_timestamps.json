@@ -15136,6 +15136,10 @@
       "at": "2026-12-29T20:22:13Z",
       "sha": "7c2bc4d"
     },
+    "tess-10-sector-frozen-rules-kilonova-search": {
+      "at": "2027-01-02T15:06:45Z",
+      "sha": "7739696"
+    },
     "tess-1230-uncovered-galaxies-kilonova-null": {
       "at": "2026-12-19T11:46:36Z",
       "sha": "b584f25"
@@ -33732,7 +33736,8 @@
     "6866": "/orion-ob1-1994-members-gaia-dr4",
     "6867": "/slowpokes-ii-pairs-gaia-dr4",
     "6868": "/toi-1260-outer-giant-keck",
-    "6869": "/tic-152825734-triple#followup-eclipses-were-much-shallower-in-2007"
+    "6869": "/tic-152825734-triple#followup-eclipses-were-much-shallower-in-2007",
+    "6870": "/tess-10-sector-frozen-rules-kilonova-search"
   },
   "verifications": {
     "jws059": [
