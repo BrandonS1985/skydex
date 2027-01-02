@@ -140,6 +140,10 @@
       "at": "2026-12-12T00:49:34Z",
       "sha": "a7e89c9"
     },
+    "2025-mh350-decam-precovery-2019-2023": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
     "2025-mt387": {
       "at": "2026-12-14T07:23:08Z",
       "sha": "d437731"
@@ -2812,6 +2816,18 @@
       "at": "2026-12-30T11:26:40Z",
       "sha": "97f5e14"
     },
+    "dso0675-archival-tno-2014": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso0677-archival-tno-2014": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso0678-archival-tno-2014": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
     "dso0691-steep-kuiper-belt-tno-2004-2019": {
       "at": "2026-12-30T11:27:33Z",
       "sha": "fbfb25c"
@@ -3272,6 +3288,10 @@
       "at": "2027-01-02T06:28:03Z",
       "sha": "239e7ef"
     },
+    "dso1099-archival-tno-2014": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
     "dso1100-archival-tno-2014": {
       "at": "2027-01-02T06:28:03Z",
       "sha": "239e7ef"
@@ -3371,6 +3391,30 @@
     "dso1147-archival-tno-2017": {
       "at": "2027-01-02T06:28:03Z",
       "sha": "239e7ef"
+    },
+    "dso1151-archival-tno-2011": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso1152-archival-tno-2011": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso1153-archival-tno-2017": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso1156-archival-tno-2014-2022": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso1157-archival-tno-2014-2016": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
+    },
+    "dso1163-archival-tno-2022": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
     },
     "dso1184-extreme-tno-392-au-2005-2007": {
       "at": "2027-01-01T11:12:48Z",
@@ -15996,6 +16040,10 @@
       "at": "2026-12-20T23:40:30Z",
       "sha": "ab2f239"
     },
+    "tic-35349987-eclipses-every-21-48-days": {
+      "at": "2027-01-02T10:12:44Z",
+      "sha": "929c4e2"
+    },
     "tic-355579149-transit-candidate": {
       "at": "2026-12-11T01:27:14Z",
       "sha": "f4fdec3"
@@ -16323,6 +16371,10 @@
     "tic-468900162-rapid-mdwarf-binaries": {
       "at": "2026-12-18T21:32:59Z",
       "sha": "535c58d"
+    },
+    "tic-4809705-dips-every-1-46-days": {
+      "at": "2027-01-02T10:13:21Z",
+      "sha": "552d46f"
     },
     "tic-49613628": {
       "at": "2026-12-30T07:28:59Z",
@@ -19325,6 +19377,10 @@
     "dso0923-steep-kuiper-belt-tno-2005-2017/dso0923-same-object-reported-25-december": {
       "at": "2026-12-30T16:09:18Z",
       "sha": "96a7e9b"
+    },
+    "dso1017-tno-39-45-au-2006/cfht-july-2006-october-2010": {
+      "at": "2027-01-02T10:13:41Z",
+      "sha": "9904609"
     },
     "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
       "at": "2026-12-27T09:25:47Z",
@@ -33255,7 +33311,10 @@
     "6762": "/ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik",
     "6763": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days",
     "6764": "/moon-procellarum-new-crater-2021-clawdrave",
-    "6765": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds"
+    "6765": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds",
+    "6766": "/2025-mh350-decam-precovery-2019-2023",
+    "6767": "/tic-35349987-eclipses-every-21-48-days",
+    "6768": "/tic-4809705-dips-every-1-46-days"
   },
   "verifications": {
     "jws059": [
