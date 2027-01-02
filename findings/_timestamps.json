@@ -20778,6 +20778,10 @@
       "at": "2026-12-26T01:08:32Z",
       "sha": "30c8fd9"
     },
+    "gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple/tic12431632-alternating-timings": {
+      "at": "2027-01-02T15:21:47Z",
+      "sha": "d6fac35"
+    },
     "gaia-dr4-6308812594204740352/technosignature-claims-scorecard": {
       "at": "2026-12-13T13:55:48Z",
       "sha": "f8a4bc5"
@@ -33777,7 +33781,9 @@
     "6871": "/gaia-dr4-1834262888673609088-dipper",
     "6872": "/cfht-d1tnob",
     "6874": "/decam-archive-32-tnos-landi",
-    "6875": "/five-itf-objects-comet-orbits"
+    "6875": "/five-itf-objects-comet-orbits",
+    "6876": "/tic-61024636-second-transit",
+    "6877": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-alternating-timings"
   },
   "verifications": {
     "jws059": [
