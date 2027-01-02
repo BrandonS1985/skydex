@@ -23926,6 +23926,10 @@
       "at": "2026-12-31T08:32:39Z",
       "sha": "5482ad6"
     },
+    "tic-198487336-eclipsing-binary/a-third-body-bends-its-path": {
+      "at": "2027-01-02T10:48:26Z",
+      "sha": "4b4a750"
+    },
     "tic-201816114-transit-candidate/independent-recovery": {
       "at": "2026-12-11T10:12:42Z",
       "sha": "328e337"
@@ -33346,7 +33350,8 @@
     "6773": "/star-with-two-eclipses-23-days-apart-every-513-days",
     "6774": "/giant-star-in-cassiopeia-begins-to-fade",
     "6775": "/two-long-eclipses-in-cygnus",
-    "6776": "/close-star-pairs-gaia-dr4-speeds-tess"
+    "6776": "/close-star-pairs-gaia-dr4-speeds-tess",
+    "6777": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path"
   },
   "verifications": {
     "jws059": [
