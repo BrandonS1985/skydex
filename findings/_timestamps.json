@@ -23814,6 +23814,10 @@
       "at": "2026-12-31T16:14:29Z",
       "sha": "cc8e5e5"
     },
+    "six-published-orbit-tilts-against-gaia-dr4/tilts-from-2005": {
+      "at": "2027-01-02T16:17:00Z",
+      "sha": "0d53cfe"
+    },
     "six-stars-faded-away-hendrik/ophiuchus-star-back-since-2020-with-slow-waves": {
       "at": "2026-12-27T17:14:36Z",
       "sha": "66bbd54"
@@ -33853,7 +33857,8 @@
     "6890": "/dp1054-large-tno-2017-2021",
     "6893": "/tic-93316328-triple#followup-third-star-confirmed-planning-clock-is-off",
     "6894": "/uranus-subaru-2008-2024",
-    "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check"
+    "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check",
+    "6896": "/six-published-orbit-tilts-against-gaia-dr4#followup-tilts-from-2005"
   },
   "verifications": {
     "jws059": [
