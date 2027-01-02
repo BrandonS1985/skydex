@@ -2000,6 +2000,10 @@
       "at": "2026-12-25T01:07:15Z",
       "sha": "519b924"
     },
+    "desi-j175037-671717-euclid-double": {
+      "at": "2027-01-02T11:15:34Z",
+      "sha": "7f54997"
+    },
     "desi-lens-chances-two-steps": {
       "at": "2026-12-28T06:10:09Z",
       "sha": "08d2686"
@@ -6616,6 +6620,10 @@
       "at": "2026-12-13T16:08:50Z",
       "sha": "892d913"
     },
+    "gaia-dr4-j192748-deep-fades": {
+      "at": "2027-01-02T11:15:01Z",
+      "sha": "9b80db8"
+    },
     "gaia-dr4-j2309-3405-quasar-pair": {
       "at": "2026-12-17T18:52:25Z",
       "sha": "21cdfca"
@@ -8807,6 +8815,10 @@
     "j165552-tidal-disruption-candidate-hendrik": {
       "at": "2026-12-25T08:51:25Z",
       "sha": "94c20cf"
+    },
+    "j165855-southern-offset": {
+      "at": "2027-01-02T11:16:21Z",
+      "sha": "0dab6a7"
     },
     "j1702-6058": {
       "at": "2026-12-22T18:45:40Z",
@@ -13720,6 +13732,10 @@
       "at": "2026-12-15T14:53:11Z",
       "sha": "a011ae6"
     },
+    "rubies-uds-813015-oxygen-burst": {
+      "at": "2027-01-02T11:15:14Z",
+      "sha": "be13918"
+    },
     "rubin-170050503699857416-fast-dip-hendrik": {
       "at": "2026-12-27T07:32:21Z",
       "sha": "7fb1bee"
@@ -15108,6 +15124,10 @@
       "at": "2026-12-16T20:19:35Z",
       "sha": "aa5c9e4"
     },
+    "tess-hd-86976-rapid-oscillation": {
+      "at": "2027-01-02T11:15:47Z",
+      "sha": "b410069"
+    },
     "tess-hz-6492-13-candidates": {
       "at": "2026-12-31T10:23:34Z",
       "sha": "11fcc5d"
@@ -15727,6 +15747,10 @@
     "tic-232615051-eclipses": {
       "at": "2026-12-27T20:29:59Z",
       "sha": "06b34aa"
+    },
+    "tic-233005602-eclipse-timing": {
+      "at": "2027-01-02T11:15:20Z",
+      "sha": "ffeac47"
     },
     "tic-233210692-eclipse-host": {
       "at": "2026-12-19T20:58:28Z",
@@ -18739,6 +18763,10 @@
     "ztf-oph-j182542-eclipsing-hot-subdwarf-candidate": {
       "at": "2026-12-12T03:40:02Z",
       "sha": "ee0216c"
+    },
+    "ztf-rapid-white-dwarf-binary-vetting": {
+      "at": "2027-01-02T11:15:41Z",
+      "sha": "84c7431"
     },
     "ztf-sgr-j193259-dwarf-nova-candidate": {
       "at": "2026-12-11T22:49:16Z",
@@ -23474,6 +23502,10 @@
       "at": "2026-12-30T03:14:01Z",
       "sha": "446ebc8"
     },
+    "sdss5-dr20-84-changing-look-agns/third-spectra-of-the-84": {
+      "at": "2027-01-02T11:14:55Z",
+      "sha": "e1545c4"
+    },
     "seven-plate-cameras-wrong-times/listed-time-is-often-the-middle": {
       "at": "2026-12-27T23:04:46Z",
       "sha": "8a256f0"
@@ -26662,6 +26694,9 @@
     ],
     "sdss-j131232-einstein-spiral/dust-dipole-hsc-and-desi-audit": [
       "findings/followups/sdss-j131232-einstein-spiral/assets/dust-dipole-hsc-and-desi-audit/figure.webp"
+    ],
+    "sdss5-dr20-84-changing-look-agns/third-spectra-of-the-84": [
+      "findings/followups/sdss5-dr20-84-changing-look-agns/assets/third-spectra-of-the-84/four_later_spectra.webp"
     ],
     "seven-plate-cameras-wrong-times/listed-time-is-often-the-middle": [
       "findings/followups/seven-plate-cameras-wrong-times/assets/listed-time-is-often-the-middle/overlap.webp"
@@ -33363,7 +33398,15 @@
     "6778": "/annwn",
     "6779": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days",
     "6780": "/gaia-dr4-active-dwarf-velocity-bias",
-    "6781": "/wr-142a-velocities-124-day-orbit"
+    "6781": "/wr-142a-velocities-124-day-orbit",
+    "6782": "/gaia-dr4-j192748-deep-fades",
+    "6783": "/tess-hd-86976-rapid-oscillation",
+    "6784": "/tic-233005602-eclipse-timing",
+    "6785": "/ztf-rapid-white-dwarf-binary-vetting",
+    "6786": "/rubies-uds-813015-oxygen-burst",
+    "6787": "/desi-j175037-671717-euclid-double",
+    "6788": "/j165855-southern-offset",
+    "6789": "/sdss5-dr20-84-changing-look-agns#followup-third-spectra-of-the-84"
   },
   "verifications": {
     "jws059": [
