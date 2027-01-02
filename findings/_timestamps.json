@@ -9784,6 +9784,10 @@
       "at": "2026-12-16T12:47:28Z",
       "sha": "637a345"
     },
+    "lp-425-244-companion": {
+      "at": "2027-01-02T12:52:14Z",
+      "sha": "f2869af"
+    },
     "lp-655-48-gaia-dr4-cold-giant": {
       "at": "2026-12-16T20:12:18Z",
       "sha": "b0a3b87"
@@ -10315,6 +10319,10 @@
     "ned-d-distance-column-65-rows": {
       "at": "2027-01-01T17:15:54Z",
       "sha": "6fe1d7f"
+    },
+    "neid-five-giants-weighed": {
+      "at": "2027-01-02T12:52:34Z",
+      "sha": "d5bcdfd"
     },
     "neo-pair-candidate-2011gc-2021gc6": {
       "at": "2026-12-19T07:18:17Z",
@@ -16716,6 +16724,10 @@
       "at": "2026-12-16T16:49:17Z",
       "sha": "7cc050e"
     },
+    "toi-4103-hidden-companion": {
+      "at": "2027-01-02T12:53:01Z",
+      "sha": "dfc150e"
+    },
     "toi-4190-b": {
       "at": "2026-12-18T14:19:57Z",
       "sha": "4f801cf"
@@ -16771,6 +16783,10 @@
     "toi-5229-b": {
       "at": "2026-12-18T15:23:48Z",
       "sha": "f88df26"
+    },
+    "toi-5241-b-mass": {
+      "at": "2027-01-02T12:52:47Z",
+      "sha": "4d83d64"
     },
     "toi-5526-b": {
       "at": "2026-12-16T16:36:02Z",
@@ -33521,7 +33537,11 @@
     "6813": "/tic-26692196-orange-dwarf-eclipsing-pair",
     "6814": "/boyajian-zero-ir-dippers-null-2027",
     "6815": "/simbad-measurement-table-faults#followup-proper-motions-four-papers",
-    "6816": "/wrong-equinox-star-tables"
+    "6816": "/wrong-equinox-star-tables",
+    "6817": "/lp-425-244-companion",
+    "6818": "/toi-4103-hidden-companion",
+    "6819": "/toi-5241-b-mass",
+    "6820": "/neid-five-giants-weighed"
   },
   "verifications": {
     "jws059": [
