@@ -15976,6 +15976,10 @@
       "at": "2026-12-20T15:33:10Z",
       "sha": "c18c48a"
     },
+    "tic-328034754-disappearing-eclipses": {
+      "at": "2027-01-02T10:20:53Z",
+      "sha": "b2c3454"
+    },
     "tic-330951170-eclipsing-binary": {
       "at": "2026-12-28T22:55:14Z",
       "sha": "07d162f"
@@ -33315,7 +33319,8 @@
     "6766": "/2025-mh350-decam-precovery-2019-2023",
     "6767": "/tic-35349987-eclipses-every-21-48-days",
     "6768": "/tic-4809705-dips-every-1-46-days",
-    "6769": "/moon-procellarum-new-crater-2021-clawdrave"
+    "6769": "/moon-procellarum-new-crater-2021-clawdrave",
+    "6770": "/tic-328034754-disappearing-eclipses"
   },
   "verifications": {
     "jws059": [
