@@ -24490,6 +24490,10 @@
       "at": "2026-12-31T09:16:15Z",
       "sha": "268bfbf"
     },
+    "tic-63940954-too-heavy-for-a-planet/confirmed-without-a-model-of-the-host": {
+      "at": "2027-01-02T14:05:32Z",
+      "sha": "8665e3a"
+    },
     "tic-64599527-b-candidate/gaia-hints-the-companion-dips": {
       "at": "2027-01-02T00:41:08Z",
       "sha": "e5c51e6"
@@ -33620,7 +33624,9 @@
     "6839": "/validated-planets-batch-018",
     "6840": "/j1508-3733-radio-fading",
     "6841": "/eight-giant-planet-candidates-red-dwarfs",
-    "6842": "/sfjc-archival-tnos"
+    "6842": "/sfjc-archival-tnos",
+    "6843": "/dp2684-large-tno-2024-2025",
+    "6844": "/tic-63940954-too-heavy-for-a-planet#followup-confirmed-without-a-model-of-the-host"
   },
   "verifications": {
     "jws059": [
