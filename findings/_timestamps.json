@@ -17564,6 +17564,10 @@
       "at": "2026-12-21T17:23:00Z",
       "sha": "3a5002b"
     },
+    "us-1800-fading-broad-lines": {
+      "at": "2027-01-02T13:34:39Z",
+      "sha": "3076750"
+    },
     "usco-j160018-4-223011-outbursts-of-1902-and-1947-hendrik": {
       "at": "2026-12-31T09:13:18Z",
       "sha": "bce2a4b"
@@ -33574,7 +33578,8 @@
     "6826": "/kepler-sunlike-superflares-double-cosmic-ray-hits",
     "6827": "/j1439-0042-radio-fading",
     "6828": "/tyc-9201-73-1-hidden-star",
-    "6829": "/gj-1128-gaia-dr4-cold-jupiter#followup-gj-1128-acceleration-check"
+    "6829": "/gj-1128-gaia-dr4-cold-jupiter#followup-gj-1128-acceleration-check",
+    "6830": "/us-1800-fading-broad-lines"
   },
   "verifications": {
     "jws059": [
