@@ -14212,6 +14212,10 @@
       "at": "2026-12-23T18:31:32Z",
       "sha": "82b8762"
     },
+    "seven-baby-stars-that-keep-erupting": {
+      "at": "2027-01-02T12:15:48Z",
+      "sha": "500c242"
+    },
     "seven-distant-objects-coias-tracklets": {
       "at": "2027-01-01T23:02:40Z",
       "sha": "89b6bda"
@@ -16951,6 +16955,10 @@
     "two-galactic-centre-stars-dimmed-and-returning": {
       "at": "2026-12-24T00:17:29Z",
       "sha": "9d68ce8"
+    },
+    "two-giant-stars-eclipsed-every-two-years-and-every-seven-months": {
+      "at": "2027-01-02T12:16:03Z",
+      "sha": "1940597"
     },
     "two-giants-blue-outbursts-hendrik": {
       "at": "2026-12-27T07:28:59Z",
@@ -33438,7 +33446,9 @@
     "6802": "/eso-schmidt-plate-log-dates",
     "6803": "/ec-19249-7343-white-dwarf-19-parsecs",
     "6804": "/euclid-j084559-655944-dwarf-galaxy-candidate",
-    "6805": "/euclid-j095207-684339-nearby-dwarf-galaxy"
+    "6805": "/euclid-j095207-684339-nearby-dwarf-galaxy",
+    "6806": "/seven-baby-stars-that-keep-erupting",
+    "6807": "/two-giant-stars-eclipsed-every-two-years-and-every-seven-months"
   },
   "verifications": {
     "jws059": [
