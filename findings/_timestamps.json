@@ -1208,6 +1208,10 @@
       "at": "2027-01-02T09:22:00Z",
       "sha": "53644df"
     },
+    "cfht-d1tnob": {
+      "at": "2027-01-02T15:19:20Z",
+      "sha": "62437fc"
+    },
     "cfht-d1tnoc": {
       "at": "2027-01-02T09:22:00Z",
       "sha": "53644df"
@@ -33771,6 +33775,7 @@
     "6869": "/tic-152825734-triple#followup-eclipses-were-much-shallower-in-2007",
     "6870": "/tess-10-sector-frozen-rules-kilonova-search",
     "6871": "/gaia-dr4-1834262888673609088-dipper",
+    "6872": "/cfht-d1tnob",
     "6874": "/decam-archive-32-tnos-landi",
     "6875": "/five-itf-objects-comet-orbits"
   },
