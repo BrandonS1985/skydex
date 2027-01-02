@@ -17324,6 +17324,10 @@
       "at": "2026-12-10T20:47:18Z",
       "sha": "e60cbb3"
     },
+    "tyc-9201-73-1-hidden-star": {
+      "at": "2027-01-02T13:26:24Z",
+      "sha": "0f822e8"
+    },
     "tyc-9263-765-1-tic-263630223-rapid-pulsator-heavy-elements": {
       "at": "2026-12-15T03:59:13Z",
       "sha": "01fda35"
@@ -21730,6 +21734,10 @@
       "at": "2026-12-29T12:06:22Z",
       "sha": "2073887"
     },
+    "gj-1128-gaia-dr4-cold-jupiter/gj-1128-acceleration-check": {
+      "at": "2027-01-02T13:27:04Z",
+      "sha": "c5ee48a"
+    },
     "gonggong-system-mass/own-hubble-measurement-confirms-the-higher-mass": {
       "at": "2027-01-01T11:23:26Z",
       "sha": "9c1711d"
@@ -22445,6 +22453,10 @@
     "lotss-dr3-j0118-1029-giant-radio-galaxy/live-radio-photoz-audit": {
       "at": "2026-12-15T22:07:03Z",
       "sha": "d011906"
+    },
+    "lp-655-48-gaia-dr4-cold-giant/lp-655-48-orbit-and-twin-check": {
+      "at": "2027-01-02T13:27:04Z",
+      "sha": "c5ee48a"
     },
     "lp-768-113-b/gaia-orbit-holds-speeds-support-it-at-two-sigma": {
       "at": "2026-12-29T20:48:23Z",
@@ -33560,7 +33572,9 @@
     "6824": "/sfjc-archival-tnos",
     "6825": "/j162109-394632-red-giant-at-1600-km-per-s-hendrik#followup-roman-check-of-39-luna-2024-stars",
     "6826": "/kepler-sunlike-superflares-double-cosmic-ray-hits",
-    "6827": "/j1439-0042-radio-fading"
+    "6827": "/j1439-0042-radio-fading",
+    "6828": "/tyc-9201-73-1-hidden-star",
+    "6829": "/gj-1128-gaia-dr4-cold-jupiter#followup-gj-1128-acceleration-check"
   },
   "verifications": {
     "jws059": [
