@@ -568,6 +568,10 @@
       "at": "2026-12-29T07:24:28Z",
       "sha": "fc4b774"
     },
+    "annwn": {
+      "at": "2027-01-02T10:50:45Z",
+      "sha": "4ffd902"
+    },
     "answer-days-of-our-spacecraft-signals": {
       "at": "2027-01-01T12:28:30Z",
       "sha": "114976c"
@@ -33351,7 +33355,9 @@
     "6774": "/giant-star-in-cassiopeia-begins-to-fade",
     "6775": "/two-long-eclipses-in-cygnus",
     "6776": "/close-star-pairs-gaia-dr4-speeds-tess",
-    "6777": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path"
+    "6777": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path",
+    "6778": "/annwn",
+    "6779": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days"
   },
   "verifications": {
     "jws059": [
