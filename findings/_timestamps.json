@@ -19914,6 +19914,10 @@
       "at": "2026-12-10T02:02:15Z",
       "sha": "352b0f2"
     },
+    "fifty-four-eclipsing-cataclysmic-variables/two-year-faint-state-gaia-dr3-6012801382286959488": {
+      "at": "2027-01-02T14:17:09Z",
+      "sha": "bcedb3d"
+    },
     "first-j0849-4755-faded-radio-source/the-core-may-be-gone-and-the-2021-flare-is-a-supernova": {
       "at": "2026-12-30T23:58:20Z",
       "sha": "8232aa8"
@@ -21757,6 +21761,10 @@
     "giant-planet-candidates-tic-468905918/three-listed-in-tess-ten-thousand": {
       "at": "2026-12-29T12:06:22Z",
       "sha": "2073887"
+    },
+    "giant-star-in-cassiopeia-begins-to-fade/fourth-fading-winter-2024-25": {
+      "at": "2027-01-02T14:17:09Z",
+      "sha": "bcedb3d"
     },
     "gj-1128-gaia-dr4-cold-jupiter/gj-1128-acceleration-check": {
       "at": "2027-01-02T13:27:04Z",
@@ -33627,7 +33635,8 @@
     "6842": "/sfjc-archival-tnos",
     "6843": "/dp2684-large-tno-2024-2025",
     "6844": "/tic-63940954-too-heavy-for-a-planet#followup-confirmed-without-a-model-of-the-host",
-    "6845": "/decam-archive-32-tnos-landi"
+    "6845": "/decam-archive-32-tnos-landi",
+    "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488"
   },
   "verifications": {
     "jws059": [
