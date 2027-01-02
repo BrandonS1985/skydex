@@ -8784,6 +8784,10 @@
       "at": "2026-12-29T16:17:16Z",
       "sha": "18cced9"
     },
+    "j1439-0042-radio-fading": {
+      "at": "2027-01-02T12:29:11Z",
+      "sha": "234e47f"
+    },
     "j144352-761146-visible-flash-before-dust-j135917-513701-transient-dust-hendrik": {
       "at": "2026-12-31T09:11:31Z",
       "sha": "506932c"
@@ -33463,7 +33467,8 @@
     "6807": "/two-giant-stars-eclipsed-every-two-years-and-every-seven-months",
     "6808": "/gj166-mg442-link",
     "6809": "/dso1184-extreme-tno-392-au-2005-2007#followup-dso1184-same-object-reported-26-december",
-    "6810": "/tic-845715917-eclipse-characterization#followup-gaia-shows-which-star-is-eclipsed"
+    "6810": "/tic-845715917-eclipse-characterization#followup-gaia-shows-which-star-is-eclipsed",
+    "6811": "/j1439-0042-radio-fading"
   },
   "verifications": {
     "jws059": [
