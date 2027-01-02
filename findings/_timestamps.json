@@ -8352,6 +8352,10 @@
       "at": "2026-12-27T21:12:09Z",
       "sha": "d9bf7aa"
     },
+    "hidden-third-stars-close-pairs": {
+      "at": "2027-01-02T15:36:07Z",
+      "sha": "d88f4ea"
+    },
     "hidden-white-dwarfs-within-40-parsecs": {
       "at": "2026-12-28T18:28:49Z",
       "sha": "1421933"
@@ -17147,6 +17151,10 @@
     "two-heavy-white-dwarf-or-neutron-star-candidates-within-300-ly": {
       "at": "2026-12-11T20:43:22Z",
       "sha": "2676028"
+    },
+    "two-hidden-white-dwarfs-triples": {
+      "at": "2027-01-02T15:36:07Z",
+      "sha": "d88f4ea"
     },
     "two-long-eclipses-in-cygnus": {
       "at": "2027-01-02T10:32:44Z",
@@ -33825,7 +33833,8 @@
     "6880": "/annwn#followup-five-four-lock-ten-million-years",
     "6881": "/zoe-pf#followup-ten-million-year-run",
     "6882": "/shcg009-subaru-decam-detached-tno#followup-which-nights-decide-the-class",
-    "6883": "/tic-328034754-disappearing-eclipses#followup-eclipses-of-2026-are-late-not-shallow"
+    "6883": "/tic-328034754-disappearing-eclipses#followup-eclipses-of-2026-are-late-not-shallow",
+    "6884": "/hidden-third-stars-close-pairs"
   },
   "verifications": {
     "jws059": [
