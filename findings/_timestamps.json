@@ -7620,6 +7620,10 @@
       "at": "2026-12-28T22:43:21Z",
       "sha": "171202b"
     },
+    "giant-star-in-cassiopeia-begins-to-fade": {
+      "at": "2027-01-02T10:31:54Z",
+      "sha": "5147828"
+    },
     "giant-stars-hidden-for-months": {
       "at": "2026-12-29T01:35:05Z",
       "sha": "ccd8bbe"
@@ -14368,6 +14372,10 @@
       "at": "2026-12-27T14:30:26Z",
       "sha": "ac16e26"
     },
+    "sixteen-giant-stars-eclipsed-on-long-orbits": {
+      "at": "2027-01-02T10:31:59Z",
+      "sha": "ba4f21e"
+    },
     "sixteen-old-supernovae-webb-red-points": {
       "at": "2026-12-29T20:33:00Z",
       "sha": "47ca895"
@@ -14779,6 +14787,10 @@
     "star-vanishing-every-six-months-since-2020-hendrik": {
       "at": "2026-12-29T12:06:43Z",
       "sha": "b13acf8"
+    },
+    "star-with-two-eclipses-23-days-apart-every-513-days": {
+      "at": "2027-01-02T10:32:12Z",
+      "sha": "8754c36"
     },
     "stardiscovery-tess-eb-batch1": {
       "at": "2026-12-12T13:28:27Z",
@@ -16920,6 +16932,10 @@
       "at": "2026-12-11T20:43:22Z",
       "sha": "2676028"
     },
+    "two-long-eclipses-in-cygnus": {
+      "at": "2027-01-02T10:32:44Z",
+      "sha": "4b7a92e"
+    },
     "two-more-gaia-dr4-sb2-tess-eclipsers": {
       "at": "2026-12-26T20:53:50Z",
       "sha": "056ef65"
@@ -17011,6 +17027,10 @@
     "two-white-dwarfs-months-long-dimming-hendrik": {
       "at": "2026-12-27T07:31:04Z",
       "sha": "aff4ba9"
+    },
+    "two-young-stars-fade-and-flare-on-repeat": {
+      "at": "2027-01-02T10:31:10Z",
+      "sha": "c6516dc"
     },
     "two-young-stars-nearly-vanished-2026-hendrik": {
       "at": "2026-12-27T07:25:14Z",
@@ -33320,7 +33340,12 @@
     "6767": "/tic-35349987-eclipses-every-21-48-days",
     "6768": "/tic-4809705-dips-every-1-46-days",
     "6769": "/moon-procellarum-new-crater-2021-clawdrave",
-    "6770": "/tic-328034754-disappearing-eclipses"
+    "6770": "/tic-328034754-disappearing-eclipses",
+    "6771": "/two-young-stars-fade-and-flare-on-repeat",
+    "6772": "/sixteen-giant-stars-eclipsed-on-long-orbits",
+    "6773": "/star-with-two-eclipses-23-days-apart-every-513-days",
+    "6774": "/giant-star-in-cassiopeia-begins-to-fade",
+    "6775": "/two-long-eclipses-in-cygnus"
   },
   "verifications": {
     "jws059": [
