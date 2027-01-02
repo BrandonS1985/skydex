@@ -4388,6 +4388,10 @@
       "at": "2026-12-14T09:03:26Z",
       "sha": "3644be1"
     },
+    "exoplanet-archive-cks7-stellar-density-unit": {
+      "at": "2027-01-02T16:35:22Z",
+      "sha": "484cd47"
+    },
     "exoplanet-archive-default-transit-times-wrong-clock": {
       "at": "2026-12-25T08:56:56Z",
       "sha": "a728e7d"
@@ -19642,9 +19646,21 @@
       "at": "2026-12-31T03:00:05Z",
       "sha": "0cd4b39"
     },
+    "dso0121-red-scattered-tno-2014-2019/locked-in-5-2-resonance": {
+      "at": "2027-01-02T16:34:42Z",
+      "sha": "0449a4d"
+    },
     "dso0192-tno-36-56-au-2019/dso0192-first-published-as-hogmanay": {
       "at": "2027-01-02T09:46:30Z",
       "sha": "6168038"
+    },
+    "dso0237-neptune-crossing-tno-2012-2025/temporary-companion-of-neptune": {
+      "at": "2027-01-02T16:34:51Z",
+      "sha": "2cabd2d"
+    },
+    "dso0735-tno-near-7-3-resonance-2005-2018/locked-in-7-3-resonance": {
+      "at": "2027-01-02T16:34:47Z",
+      "sha": "b15ef13"
     },
     "dso0748-neptune-crossing-tno-2006-2023/dso0748-same-object-reported-25-december": {
       "at": "2026-12-30T16:09:18Z",
@@ -19665,6 +19681,10 @@
     "dso0923-steep-kuiper-belt-tno-2005-2017/dso0923-same-object-reported-25-december": {
       "at": "2026-12-30T16:09:18Z",
       "sha": "96a7e9b"
+    },
+    "dso1014-scattered-disc-tno-71-au-2008-2023/locked-in-11-3-resonance": {
+      "at": "2027-01-02T16:37:23Z",
+      "sha": "2c4b868"
     },
     "dso1017-tno-39-45-au-2006/cfht-july-2006-october-2010": {
       "at": "2027-01-02T10:13:41Z",
@@ -25646,8 +25666,20 @@
     "dso0004-distant-comet-candidate/decam-january-2022": [
       "findings/followups/dso0004-distant-comet-candidate/assets/decam-january-2022/figure.webp"
     ],
+    "dso0121-red-scattered-tno-2014-2019/locked-in-5-2-resonance": [
+      "findings/followups/dso0121-red-scattered-tno-2014-2019/assets/locked-in-5-2-resonance/figure.webp"
+    ],
     "dso0192-tno-36-56-au-2019/dso0192-first-published-as-hogmanay": [
       "findings/followups/dso0192-tno-36-56-au-2019/assets/dso0192-first-published-as-hogmanay/hogmanay-orbit-and-four-nights.webp"
+    ],
+    "dso0237-neptune-crossing-tno-2012-2025/temporary-companion-of-neptune": [
+      "findings/followups/dso0237-neptune-crossing-tno-2012-2025/assets/temporary-companion-of-neptune/figure.webp"
+    ],
+    "dso0735-tno-near-7-3-resonance-2005-2018/locked-in-7-3-resonance": [
+      "findings/followups/dso0735-tno-near-7-3-resonance-2005-2018/assets/locked-in-7-3-resonance/figure.webp"
+    ],
+    "dso1014-scattered-disc-tno-71-au-2008-2023/locked-in-11-3-resonance": [
+      "findings/followups/dso1014-scattered-disc-tno-71-au-2008-2023/assets/locked-in-11-3-resonance/figure.webp"
     ],
     "dso1025-tilted-tno-near-3-2-resonance-2017-2021/found-in-2013-and-locked-in-3-2": [
       "findings/followups/dso1025-tilted-tno-near-3-2-resonance-2017-2021/assets/found-in-2013-and-locked-in-3-2/figure.webp"
@@ -33868,7 +33900,13 @@
     "6894": "/uranus-subaru-2008-2024",
     "6895": "/gdr4-mdwarf-astrometric-bd-candidates#followup-three-orbits-check",
     "6896": "/six-published-orbit-tilts-against-gaia-dr4#followup-tilts-from-2005",
-    "6898": "/j0821-2348-changing-look-agn-xray#followup-desi-quasar-check"
+    "6898": "/j0821-2348-changing-look-agn-xray#followup-desi-quasar-check",
+    "6899": "/exoplanet-archive-cks7-stellar-density-unit",
+    "6900": "/decam-2025-four-distant-worlds",
+    "6901": "/dso0237-neptune-crossing-tno-2012-2025#followup-temporary-companion-of-neptune",
+    "6902": "/dso1014-scattered-disc-tno-71-au-2008-2023#followup-locked-in-11-3-resonance",
+    "6903": "/dso0735-tno-near-7-3-resonance-2005-2018#followup-locked-in-7-3-resonance",
+    "6904": "/dso0121-red-scattered-tno-2014-2019#followup-locked-in-5-2-resonance"
   },
   "verifications": {
     "jws059": [
