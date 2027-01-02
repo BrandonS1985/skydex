@@ -16728,6 +16728,10 @@
       "at": "2026-12-26T05:01:14Z",
       "sha": "5ff7709"
     },
+    "toi-1260-outer-giant-keck": {
+      "at": "2027-01-02T14:59:34Z",
+      "sha": "f6fcfc3"
+    },
     "toi-1692-b-c": {
       "at": "2026-12-16T16:10:15Z",
       "sha": "942637a"
@@ -33722,7 +33726,8 @@
     "6864": "/kepler-host-neighbours-gaia-dr4",
     "6865": "/g2161-half-cycle-recount",
     "6866": "/orion-ob1-1994-members-gaia-dr4",
-    "6867": "/slowpokes-ii-pairs-gaia-dr4"
+    "6867": "/slowpokes-ii-pairs-gaia-dr4",
+    "6868": "/toi-1260-outer-giant-keck"
   },
   "verifications": {
     "jws059": [
