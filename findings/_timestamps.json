@@ -17876,6 +17876,10 @@
       "at": "2027-01-02T09:07:54Z",
       "sha": "e8125c3"
     },
+    "validated-planets-batch-018": {
+      "at": "2027-01-02T13:58:12Z",
+      "sha": "1d1f8af"
+    },
     "van-maanen-2-dr4-orbit-perspective-artefact": {
       "at": "2026-12-15T14:40:21Z",
       "sha": "a6e5f6e"
@@ -33604,7 +33608,8 @@
     "6833": "/grb-251115a-251214b-lensed#followup-fors2-reextraction-redshift",
     "6834": "/two-red-dwarfs-with-a-hidden-partner#followup-steady-beat-is-no-proof-but-the-color-helps",
     "6835": "/three-ultracompact-binaries-harvard-outbursts",
-    "6836": "/j0440-2314-radio-brightening"
+    "6836": "/j0440-2314-radio-brightening",
+    "6839": "/validated-planets-batch-018"
   },
   "verifications": {
     "jws059": [
