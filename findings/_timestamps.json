@@ -7668,6 +7668,10 @@
       "at": "2027-01-02T09:25:05Z",
       "sha": "e6f8820"
     },
+    "gj166-mg442-link": {
+      "at": "2027-01-02T12:24:24Z",
+      "sha": "8260643"
+    },
     "gj806b-jwst-go4931-miri-thermal-emission": {
       "at": "2026-12-29T17:47:05Z",
       "sha": "fcc2695"
@@ -19458,6 +19462,10 @@
       "at": "2027-01-02T10:13:41Z",
       "sha": "9904609"
     },
+    "dso1184-extreme-tno-392-au-2005-2007/dso1184-same-object-reported-26-december": {
+      "at": "2027-01-02T12:25:08Z",
+      "sha": "dd4b954"
+    },
     "dusty-giants-century-hendrik/the-fades-have-almost-no-colour": {
       "at": "2026-12-27T09:25:47Z",
       "sha": "cafe8b5"
@@ -24389,6 +24397,10 @@
     "tic-83624200-eclipse-timing/gaia-clock-and-masses": {
       "at": "2026-12-28T10:45:12Z",
       "sha": "8b4daae"
+    },
+    "tic-845715917-eclipse-characterization/gaia-shows-which-star-is-eclipsed": {
+      "at": "2027-01-02T12:26:26Z",
+      "sha": "8ce08b2"
     },
     "tic-92016178-eclipses/gaia-neowise": {
       "at": "2026-12-22T05:30:19Z",
@@ -33448,7 +33460,10 @@
     "6804": "/euclid-j084559-655944-dwarf-galaxy-candidate",
     "6805": "/euclid-j095207-684339-nearby-dwarf-galaxy",
     "6806": "/seven-baby-stars-that-keep-erupting",
-    "6807": "/two-giant-stars-eclipsed-every-two-years-and-every-seven-months"
+    "6807": "/two-giant-stars-eclipsed-every-two-years-and-every-seven-months",
+    "6808": "/gj166-mg442-link",
+    "6809": "/dso1184-extreme-tno-392-au-2005-2007#followup-dso1184-same-object-reported-26-december",
+    "6810": "/tic-845715917-eclipse-characterization#followup-gaia-shows-which-star-is-eclipsed"
   },
   "verifications": {
     "jws059": [
