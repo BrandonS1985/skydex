@@ -7744,6 +7744,10 @@
       "at": "2027-01-02T09:53:15Z",
       "sha": "e00796a"
     },
+    "gj-3822-b-second-telescope": {
+      "at": "2027-01-02T16:47:13Z",
+      "sha": "2885e92"
+    },
     "gj-784-b-candidate-four-tests": {
       "at": "2027-01-01T18:34:36Z",
       "sha": "7a8e224"
@@ -23942,6 +23946,10 @@
       "at": "2027-01-01T09:16:13Z",
       "sha": "303a0f4"
     },
+    "star-with-two-eclipses-23-days-apart-every-513-days/gaia-speeds-confirm-a-giant-and-a-warmer-star": {
+      "at": "2027-01-02T16:45:00Z",
+      "sha": "65cfdf5"
+    },
     "stardiscovery-tess-eb-batch1/correction-earlier-records": {
       "at": "2026-12-26T11:35:31Z",
       "sha": "71b4e20"
@@ -33906,7 +33914,9 @@
     "6901": "/dso0237-neptune-crossing-tno-2012-2025#followup-temporary-companion-of-neptune",
     "6902": "/dso1014-scattered-disc-tno-71-au-2008-2023#followup-locked-in-11-3-resonance",
     "6903": "/dso0735-tno-near-7-3-resonance-2005-2018#followup-locked-in-7-3-resonance",
-    "6904": "/dso0121-red-scattered-tno-2014-2019#followup-locked-in-5-2-resonance"
+    "6904": "/dso0121-red-scattered-tno-2014-2019#followup-locked-in-5-2-resonance",
+    "6906": "/star-with-two-eclipses-23-days-apart-every-513-days#followup-gaia-speeds-confirm-a-giant-and-a-warmer-star",
+    "6907": "/gj-3822-b-second-telescope"
   },
   "verifications": {
     "jws059": [
