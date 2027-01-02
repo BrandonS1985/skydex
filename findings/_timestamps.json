@@ -5316,6 +5316,10 @@
       "at": "2026-12-15T15:07:04Z",
       "sha": "abcc1c1"
     },
+    "gaia-dr4-2806284150343813888-dipper": {
+      "at": "2027-01-02T15:26:33Z",
+      "sha": "00de8f1"
+    },
     "gaia-dr4-2870538750879109504-dusty-episode": {
       "at": "2026-12-26T11:29:37Z",
       "sha": "7b550cf"
@@ -19230,6 +19234,10 @@
       "at": "2026-12-27T03:24:41Z",
       "sha": "39a2391"
     },
+    "annwn/five-four-lock-ten-million-years": {
+      "at": "2027-01-02T15:26:08Z",
+      "sha": "87a5b1f"
+    },
     "apophis-2029-camera-spacing/apophis-castor-twin-shadows": {
       "at": "2026-12-29T13:23:01Z",
       "sha": "2373f13"
@@ -19649,6 +19657,10 @@
     "dso1017-tno-39-45-au-2006/cfht-july-2006-october-2010": {
       "at": "2027-01-02T10:13:41Z",
       "sha": "9904609"
+    },
+    "dso1025-tilted-tno-near-3-2-resonance-2017-2021/found-in-2013-and-locked-in-3-2": {
+      "at": "2027-01-02T15:26:13Z",
+      "sha": "4e32f5c"
     },
     "dso1184-extreme-tno-392-au-2005-2007/dso1184-same-object-reported-26-december": {
       "at": "2027-01-02T12:25:08Z",
@@ -23762,6 +23774,10 @@
       "at": "2026-12-30T02:26:50Z",
       "sha": "54b5b60"
     },
+    "shcg009-subaru-decam-detached-tno/which-nights-decide-the-class": {
+      "at": "2027-01-02T15:26:48Z",
+      "sha": "51f5b73"
+    },
     "short-cycles-in-three-red-stars/orbit-of-j1021": {
       "at": "2026-12-31T08:01:26Z",
       "sha": "d26c0d8"
@@ -25314,6 +25330,10 @@
       "at": "2026-12-17T09:22:00Z",
       "sha": "1d4641e"
     },
+    "zoe-pf/ten-million-year-run": {
+      "at": "2027-01-02T15:26:54Z",
+      "sha": "cb3c9a7"
+    },
     "ztf-auriga-five-new-variables/tess-ps1-wise": {
       "at": "2026-12-13T20:58:28Z",
       "sha": "e7228ca"
@@ -25461,6 +25481,9 @@
     "allsky-3-erosita-dark-tdes-gaia-dr4/spherex-host-spectra": [
       "findings/followups/allsky-3-erosita-dark-tdes-gaia-dr4/assets/spherex-host-spectra/spherex_host_spectra.webp"
     ],
+    "annwn/five-four-lock-ten-million-years": [
+      "findings/followups/annwn/assets/five-four-lock-ten-million-years/figure.webp"
+    ],
     "apophis-2029-camera-spacing/apophis-castor-twin-shadows": [
       "findings/followups/apophis-2029-camera-spacing/assets/apophis-castor-twin-shadows/main.webp"
     ],
@@ -25589,6 +25612,9 @@
     ],
     "dso0192-tno-36-56-au-2019/dso0192-first-published-as-hogmanay": [
       "findings/followups/dso0192-tno-36-56-au-2019/assets/dso0192-first-published-as-hogmanay/hogmanay-orbit-and-four-nights.webp"
+    ],
+    "dso1025-tilted-tno-near-3-2-resonance-2017-2021/found-in-2013-and-locked-in-3-2": [
+      "findings/followups/dso1025-tilted-tno-near-3-2-resonance-2017-2021/assets/found-in-2013-and-locked-in-3-2/figure.webp"
     ],
     "eleven-multi-opp-archival-tno-locks-cfht-decam/decam-2019-jul-2025-nj552": [
       "findings/followups/eleven-multi-opp-archival-tno-locks-cfht-decam/assets/decam-2019-jul-2025-nj552/nj552_2019_07_07.png",
@@ -26994,6 +27020,9 @@
     "seven-plate-cameras-wrong-times/supercosmos-times-a-day-off": [
       "findings/followups/seven-plate-cameras-wrong-times/assets/supercosmos-times-a-day-off/times.webp"
     ],
+    "shcg009-subaru-decam-detached-tno/which-nights-decide-the-class": [
+      "findings/followups/shcg009-subaru-decam-detached-tno/assets/which-nights-decide-the-class/figure.webp"
+    ],
     "short-cycles-in-three-red-stars/orbit-of-j1021": [
       "findings/followups/short-cycles-in-three-red-stars/assets/orbit-of-j1021/figure.webp"
     ],
@@ -27308,6 +27337,9 @@
     ],
     "xray-pulsar-ngc-3109-june-2025-hendrik/dark-before-and-a-hot-star": [
       "findings/followups/xray-pulsar-ngc-3109-june-2025-hendrik/assets/dark-before-and-a-hot-star/three-results.webp"
+    ],
+    "zoe-pf/ten-million-year-run": [
+      "findings/followups/zoe-pf/assets/ten-million-year-run/figure.webp"
     ],
     "ztf-auriga-five-new-variables/tess-ps1-wise": [
       "findings/followups/ztf-auriga-five-new-variables/assets/tess-ps1-wise/eclipsers.jpg"
@@ -33783,7 +33815,12 @@
     "6874": "/decam-archive-32-tnos-landi",
     "6875": "/five-itf-objects-comet-orbits",
     "6876": "/tic-61024636-second-transit",
-    "6877": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-alternating-timings"
+    "6877": "/gaia-dr4-6240909779729601792-eclipsing-m-dwarf-triple#followup-tic12431632-alternating-timings",
+    "6878": "/gaia-dr4-2806284150343813888-dipper",
+    "6879": "/dso1025-tilted-tno-near-3-2-resonance-2017-2021#followup-found-in-2013-and-locked-in-3-2",
+    "6880": "/annwn#followup-five-four-lock-ten-million-years",
+    "6881": "/zoe-pf#followup-ten-million-year-run",
+    "6882": "/shcg009-subaru-decam-detached-tno#followup-which-nights-decide-the-class"
   },
   "verifications": {
     "jws059": [
