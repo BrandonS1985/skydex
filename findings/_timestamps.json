@@ -10072,6 +10072,10 @@
       "at": "2026-12-28T07:18:25Z",
       "sha": "d017c76"
     },
+    "moon-procellarum-new-crater-2021-clawdrave": {
+      "at": "2027-01-02T10:09:53Z",
+      "sha": "cdda56c"
+    },
     "moonsearch-iii-jupiter-2003-2026": {
       "at": "2026-12-26T02:50:00Z",
       "sha": "dc1167d"
@@ -33249,7 +33253,9 @@
     "6760": "/six-tnos-decam-2019-2022-clawdrave",
     "6761": "/gaia-dr4-eccentric-warm-jupiter-outer-companions#followup-toi-5232-neighbour-test",
     "6762": "/ogle-lmc-ecl-06385-triply-eclipsing-triple-star-hendrik",
-    "6763": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days"
+    "6763": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days",
+    "6764": "/moon-procellarum-new-crater-2021-clawdrave",
+    "6765": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds"
   },
   "verifications": {
     "jws059": [
