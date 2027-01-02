@@ -24102,6 +24102,10 @@
       "at": "2026-12-28T05:39:43Z",
       "sha": "e193031"
     },
+    "tic-152825734-triple/eclipses-were-much-shallower-in-2007": {
+      "at": "2027-01-02T15:04:27Z",
+      "sha": "ae7a05a"
+    },
     "tic-154424475-eclipses/companion-seen-in-the-spectra": {
       "at": "2026-12-28T03:07:59Z",
       "sha": "45be97a"
@@ -33727,7 +33731,8 @@
     "6865": "/g2161-half-cycle-recount",
     "6866": "/orion-ob1-1994-members-gaia-dr4",
     "6867": "/slowpokes-ii-pairs-gaia-dr4",
-    "6868": "/toi-1260-outer-giant-keck"
+    "6868": "/toi-1260-outer-giant-keck",
+    "6869": "/tic-152825734-triple#followup-eclipses-were-much-shallower-in-2007"
   },
   "verifications": {
     "jws059": [
