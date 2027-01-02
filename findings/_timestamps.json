@@ -14312,6 +14312,10 @@
       "at": "2026-12-27T07:25:37Z",
       "sha": "e732f8d"
     },
+    "six-tnos-decam-2019-2022-clawdrave": {
+      "at": "2027-01-02T10:01:57Z",
+      "sha": "000f577"
+    },
     "six-white-dwarfs-light-past-hydrogen-red-limit": {
       "at": "2026-12-27T14:30:26Z",
       "sha": "ac16e26"
@@ -16556,6 +16560,10 @@
       "at": "2026-12-18T14:19:57Z",
       "sha": "4f801cf"
     },
+    "toi-4262-b-weighed": {
+      "at": "2027-01-02T09:55:57Z",
+      "sha": "207434c"
+    },
     "toi-4315-b": {
       "at": "2026-12-22T02:42:38Z",
       "sha": "e4de1bc"
@@ -16636,9 +16644,21 @@
       "at": "2026-12-19T22:54:00Z",
       "sha": "54ce82e"
     },
+    "toi-6409-b-weighed": {
+      "at": "2027-01-02T09:56:06Z",
+      "sha": "e78a918"
+    },
+    "toi-6440-b-weighed": {
+      "at": "2027-01-02T09:56:22Z",
+      "sha": "65e6f12"
+    },
     "toi-6484-b": {
       "at": "2026-12-19T16:58:34Z",
       "sha": "156bc84"
+    },
+    "toi-6596-b-weighed": {
+      "at": "2027-01-02T09:55:33Z",
+      "sha": "5e5aadd"
     },
     "toi-6618-likely-brown-dwarf": {
       "at": "2026-12-31T20:12:56Z",
@@ -20725,6 +20745,10 @@
     "gaia-dr4-dyson-audit-2026/the-eight-open-stars": {
       "at": "2026-12-30T03:29:05Z",
       "sha": "ec9f0cf"
+    },
+    "gaia-dr4-eccentric-warm-jupiter-outer-companions/toi-5232-neighbour-test": {
+      "at": "2027-01-02T10:03:32Z",
+      "sha": "bb07098"
     },
     "gaia-dr4-eleven-lensed-quasar-time-delays-h0/false-alarms-from-4000-random-pairs": {
       "at": "2027-01-01T08:43:55Z",
@@ -33212,7 +33236,14 @@
     "6751": "/pantheon-group-redshift-conventions",
     "6752": "/sfjc-archival-tnos",
     "6753": "/dso0192-tno-36-56-au-2019#followup-dso0192-first-published-as-hogmanay",
-    "6754": "/gj-2033-nearby-quadruple"
+    "6754": "/gj-2033-nearby-quadruple",
+    "6755": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds",
+    "6756": "/toi-6409-b-weighed",
+    "6757": "/toi-6596-b-weighed",
+    "6758": "/toi-6440-b-weighed",
+    "6759": "/toi-4262-b-weighed",
+    "6760": "/six-tnos-decam-2019-2022-clawdrave",
+    "6761": "/gaia-dr4-eccentric-warm-jupiter-outer-companions#followup-toi-5232-neighbour-test"
   },
   "verifications": {
     "jws059": [
