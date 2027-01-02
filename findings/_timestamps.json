@@ -3944,6 +3944,10 @@
       "at": "2026-12-14T11:00:29Z",
       "sha": "c157082"
     },
+    "eso-schmidt-plate-log-dates": {
+      "at": "2027-01-02T11:27:41Z",
+      "sha": "116dc1a"
+    },
     "eso-vst-kids-dr5-precoveries-etno-2026-ds89-and-dwarf-2014-sv349": {
       "at": "2026-12-21T23:30:34Z",
       "sha": "2083ba6"
@@ -33413,7 +33417,8 @@
     "6789": "/sdss5-dr20-84-changing-look-agns#followup-third-spectra-of-the-84",
     "6790": "/close-star-pairs-gaia-dr4-speeds-tess",
     "6791": "/tic-256563947-period-correction#followup-the-timing-errors-are-real-a-third-star",
-    "6792": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path"
+    "6792": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path",
+    "6793": "/eso-schmidt-plate-log-dates"
   },
   "verifications": {
     "jws059": [
