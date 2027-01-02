@@ -1072,6 +1072,14 @@
       "at": "2026-12-26T21:43:04Z",
       "sha": "136bdb8"
     },
+    "c087xf5-active-candidate": {
+      "at": "2027-01-02T14:20:53Z",
+      "sha": "38b0039"
+    },
+    "c0tlkz2-comet-candidate": {
+      "at": "2027-01-02T14:20:53Z",
+      "sha": "38b0039"
+    },
     "calcium-emission-without-hydrogen-ten-a-stars-hendrik": {
       "at": "2026-12-30T06:08:54Z",
       "sha": "051c3d0"
@@ -4587,6 +4595,10 @@
     "five-infrared-faint-white-dwarfs-near-the-sun": {
       "at": "2027-01-01T22:37:34Z",
       "sha": "01234eb"
+    },
+    "five-itf-objects-comet-orbits": {
+      "at": "2027-01-02T14:20:53Z",
+      "sha": "38b0039"
     },
     "five-multifacility-detached-outer-tnos-decam-cfht": {
       "at": "2026-12-18T22:03:02Z",
@@ -10971,6 +10983,10 @@
     "outer-sso-517717-347449": {
       "at": "2026-12-17T12:19:44Z",
       "sha": "b111365"
+    },
+    "p10cifn-neo-comet-orbit": {
+      "at": "2027-01-02T14:20:53Z",
+      "sha": "38b0039"
     },
     "p9518-subaru-2007-2008": {
       "at": "2026-12-21T02:24:22Z",
@@ -33646,7 +33662,8 @@
     "6845": "/decam-archive-32-tnos-landi",
     "6846": "/fourteen-stars-with-deep-or-repeated-fadings",
     "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488",
-    "6848": "/cfht-d4tnoa"
+    "6848": "/cfht-d4tnoa",
+    "6850": "/c087xf5-active-candidate"
   },
   "verifications": {
     "jws059": [
