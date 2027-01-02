@@ -15436,6 +15436,10 @@
       "at": "2026-12-19T09:09:35Z",
       "sha": "ae094a3"
     },
+    "three-ultracompact-binaries-harvard-outbursts": {
+      "at": "2027-01-02T13:50:31Z",
+      "sha": "404229f"
+    },
     "three-white-dwarf-colour-cycles": {
       "at": "2026-12-27T12:56:57Z",
       "sha": "98f18e9"
@@ -33598,7 +33602,9 @@
     "6831": "/decam-retrograde-object-and-centaur",
     "6832": "/decam-saturn-trojan-candidate-and-outer-solar-system-finds",
     "6833": "/grb-251115a-251214b-lensed#followup-fors2-reextraction-redshift",
-    "6834": "/two-red-dwarfs-with-a-hidden-partner#followup-steady-beat-is-no-proof-but-the-color-helps"
+    "6834": "/two-red-dwarfs-with-a-hidden-partner#followup-steady-beat-is-no-proof-but-the-color-helps",
+    "6835": "/three-ultracompact-binaries-harvard-outbursts",
+    "6836": "/j0440-2314-radio-brightening"
   },
   "verifications": {
     "jws059": [
