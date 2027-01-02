@@ -12092,6 +12092,22 @@
       "at": "2026-12-23T07:47:23Z",
       "sha": "a028b31"
     },
+    "roman-1400-tno-t0442-0": {
+      "at": "2027-01-02T14:38:10Z",
+      "sha": "26067a4"
+    },
+    "roman-1400-tno-t0531-0": {
+      "at": "2027-01-02T14:37:52Z",
+      "sha": "3743f07"
+    },
+    "roman-1400-tno-t0545-0": {
+      "at": "2027-01-02T14:38:31Z",
+      "sha": "908ed01"
+    },
+    "roman-1400-tno-t0630-0": {
+      "at": "2027-01-02T14:38:48Z",
+      "sha": "1db02cc"
+    },
     "roman-1400-two-moving-t-dwarfs": {
       "at": "2027-01-01T17:30:41Z",
       "sha": "4993e2a"
@@ -19334,6 +19350,10 @@
       "at": "2026-12-29T01:04:13Z",
       "sha": "e715b33"
     },
+    "cd-30-11223-orbital-decay-20yr-timing/independent-retiming-clock-test": {
+      "at": "2027-01-02T14:36:41Z",
+      "sha": "fa651d3"
+    },
     "cd40-5690-hermes-orbit/mathur-2026-audit": {
       "at": "2026-12-12T04:23:34Z",
       "sha": "e8654d2"
@@ -23938,6 +23958,10 @@
       "at": "2026-12-16T22:48:42Z",
       "sha": "a9977eb"
     },
+    "tess-hd-86976-rapid-oscillation/six-sector-repeat-and-source": {
+      "at": "2027-01-02T14:36:48Z",
+      "sha": "3d01391"
+    },
     "tess-independent-search-2-more-candidates-2027/all-dips-confirmed-and-no-heavy-companion": {
       "at": "2027-01-01T08:21:45Z",
       "sha": "7db124e"
@@ -24193,6 +24217,10 @@
     "tic-2232963-gaia-dr4-180991433684864000-triple/third-star-is-the-bright-one": {
       "at": "2026-12-26T07:12:02Z",
       "sha": "dfb1a16"
+    },
+    "tic-229071119-eclipsing-binary/sizes-measured-and-period-fixed-without-gaia": {
+      "at": "2027-01-02T14:35:08Z",
+      "sha": "c21dca2"
     },
     "tic-230133616-planet-search-eclipsing-binary-candidate/third-star": {
       "at": "2026-12-28T14:09:04Z",
@@ -25441,6 +25469,9 @@
     "carina-red-clump-background-group-candidate/red-sources-sit-on-small-dust-clouds": [
       "findings/followups/carina-red-clump-background-group-candidate/assets/red-sources-sit-on-small-dust-clouds/cutout.webp",
       "findings/followups/carina-red-clump-background-group-candidate/assets/red-sources-sit-on-small-dust-clouds/figure.webp"
+    ],
+    "cd-30-11223-orbital-decay-20yr-timing/independent-retiming-clock-test": [
+      "findings/followups/cd-30-11223-orbital-decay-20yr-timing/assets/independent-retiming-clock-test/figure.webp"
     ],
     "cep-ob3b-yso-j22572702/dss-plates": [
       "findings/followups/cep-ob3b-yso-j22572702/assets/dss-plates/plates_lightcurve.png"
@@ -26963,6 +26994,9 @@
     ],
     "tess-galah-ucac4-301-056063-roap/tess-110-111-phase-check": [
       "findings/followups/tess-galah-ucac4-301-056063-roap/assets/tess-110-111-phase-check/phase.webp"
+    ],
+    "tess-hd-86976-rapid-oscillation/six-sector-repeat-and-source": [
+      "findings/followups/tess-hd-86976-rapid-oscillation/assets/six-sector-repeat-and-source/figure.webp"
     ],
     "tess-occ-888-parysatis-20241222/parysatis-guiding-and-shadow": [
       "findings/followups/tess-occ-888-parysatis-20241222/assets/parysatis-guiding-and-shadow/parysatis.webp"
@@ -33676,7 +33710,15 @@
     "6852": "/lofar-sharp-images-candidate-hosts",
     "6853": "/hipparcos-bent-paths-gaia-dr4",
     "6854": "/slowpokes-ii-pairs-gaia-dr4",
-    "6855": "/wrong-equinox-star-tables"
+    "6855": "/wrong-equinox-star-tables",
+    "6856": "/slowpokes-ii-pairs-gaia-dr4",
+    "6857": "/tic-229071119-eclipsing-binary#followup-sizes-measured-and-period-fixed-without-gaia",
+    "6858": "/tess-hd-86976-rapid-oscillation#followup-six-sector-repeat-and-source",
+    "6859": "/cd-30-11223-orbital-decay-20yr-timing#followup-independent-retiming-clock-test",
+    "6860": "/roman-1400-tno-t0442-0",
+    "6861": "/roman-1400-tno-t0531-0",
+    "6862": "/roman-1400-tno-t0630-0",
+    "6863": "/roman-1400-tno-t0545-0"
   },
   "verifications": {
     "jws059": [
