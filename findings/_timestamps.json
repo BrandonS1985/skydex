@@ -5116,6 +5116,10 @@
       "at": "2026-12-29T19:38:05Z",
       "sha": "46a39b9"
     },
+    "gaia-dr4-1834262888673609088-dipper": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
+    },
     "gaia-dr4-1835958095104842496-dark-every-113-days": {
       "at": "2027-01-01T12:27:40Z",
       "sha": "f69c756"
@@ -5139,6 +5143,10 @@
     "gaia-dr4-1874164131285937408": {
       "at": "2026-12-13T03:34:40Z",
       "sha": "f87ac2d"
+    },
+    "gaia-dr4-190080447773136256-dipper": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
     },
     "gaia-dr4-1904898294485587456": {
       "at": "2026-12-18T16:21:44Z",
@@ -5656,6 +5664,10 @@
       "at": "2026-12-26T14:23:15Z",
       "sha": "dcfd946"
     },
+    "gaia-dr4-4711885548154809344-dipper": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
+    },
     "gaia-dr4-472003196296355712-heavy-ns-candidate": {
       "at": "2026-12-19T03:29:54Z",
       "sha": "7bb8375"
@@ -5791,6 +5803,10 @@
     "gaia-dr4-5459692474547170560-eclipsing-pair": {
       "at": "2026-12-27T19:47:37Z",
       "sha": "63d3dc2"
+    },
+    "gaia-dr4-5477544518994531584-changing-dips": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
     },
     "gaia-dr4-548058859427458688": {
       "at": "2026-12-17T12:20:07Z",
@@ -5983,6 +5999,10 @@
     "gaia-dr4-6420781429541419136": {
       "at": "2026-12-12T01:43:34Z",
       "sha": "9abaaa6"
+    },
+    "gaia-dr4-6428237935146287744-fading-white-dwarf": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
     },
     "gaia-dr4-6479177729040887424-dark-companion": {
       "at": "2026-12-24T12:45:41Z",
@@ -9343,6 +9363,10 @@
     "k-dwarf-one-off-infrared-burst-2016": {
       "at": "2026-12-28T01:35:22Z",
       "sha": "0c43628"
+    },
+    "k-dwarf-warm-dust-gone-2026": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
     },
     "k2-18b-unpublished-g395h-transits-ch4-co2": {
       "at": "2026-12-18T23:39:24Z",
@@ -18348,6 +18372,10 @@
       "at": "2026-12-17T23:32:14Z",
       "sha": "3d5fed7"
     },
+    "wdj112513p32-094929-hydrogen-and-carbon-in-turn": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
+    },
     "wdj1203-0351-dark-compact-companion-candidate": {
       "at": "2026-12-12T07:39:39Z",
       "sha": "47100c7"
@@ -18415,6 +18443,10 @@
     "wdj2010p2126-sudden-drops": {
       "at": "2026-12-30T10:30:32Z",
       "sha": "1ac554b"
+    },
+    "wdj202034p57-392212-helium-changes-with-light": {
+      "at": "2027-01-02T15:09:40Z",
+      "sha": "6e5fd77"
     },
     "wdj2034p2956": {
       "at": "2026-12-26T14:49:31Z",
@@ -33737,7 +33769,8 @@
     "6867": "/slowpokes-ii-pairs-gaia-dr4",
     "6868": "/toi-1260-outer-giant-keck",
     "6869": "/tic-152825734-triple#followup-eclipses-were-much-shallower-in-2007",
-    "6870": "/tess-10-sector-frozen-rules-kilonova-search"
+    "6870": "/tess-10-sector-frozen-rules-kilonova-search",
+    "6871": "/gaia-dr4-1834262888673609088-dipper"
   },
   "verifications": {
     "jws059": [
