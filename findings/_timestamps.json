@@ -4704,6 +4704,10 @@
       "at": "2026-12-24T12:23:26Z",
       "sha": "0c219ed"
     },
+    "fourteen-stars-with-deep-or-repeated-fadings": {
+      "at": "2027-01-02T14:18:59Z",
+      "sha": "7333cde"
+    },
     "francis-1": {
       "at": "2026-12-26T21:38:38Z",
       "sha": "39b1048"
@@ -14463,6 +14467,10 @@
     "six-white-dwarfs-light-past-hydrogen-red-limit": {
       "at": "2026-12-27T14:30:26Z",
       "sha": "ac16e26"
+    },
+    "six-wide-pairs-eclipsing-every-181-days-to-four-years": {
+      "at": "2027-01-02T14:18:59Z",
+      "sha": "7333cde"
     },
     "sixteen-giant-stars-eclipsed-on-long-orbits": {
       "at": "2027-01-02T10:31:59Z",
@@ -33636,7 +33644,9 @@
     "6843": "/dp2684-large-tno-2024-2025",
     "6844": "/tic-63940954-too-heavy-for-a-planet#followup-confirmed-without-a-model-of-the-host",
     "6845": "/decam-archive-32-tnos-landi",
-    "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488"
+    "6846": "/fourteen-stars-with-deep-or-repeated-fadings",
+    "6847": "/fifty-four-eclipsing-cataclysmic-variables#followup-two-year-faint-state-gaia-dr3-6012801382286959488",
+    "6848": "/cfht-d4tnoa"
   },
   "verifications": {
     "jws059": [
