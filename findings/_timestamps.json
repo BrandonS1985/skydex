@@ -6060,6 +6060,10 @@
       "at": "2027-01-02T07:49:18Z",
       "sha": "39ae0ac"
     },
+    "gaia-dr4-active-star-offset-calcium-lines": {
+      "at": "2027-01-02T11:03:06Z",
+      "sha": "2c21a20"
+    },
     "gaia-dr4-active-tois-multiplicity-triage": {
       "at": "2026-12-25T20:45:08Z",
       "sha": "19dc44e"
@@ -33357,7 +33361,9 @@
     "6776": "/close-star-pairs-gaia-dr4-speeds-tess",
     "6777": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path",
     "6778": "/annwn",
-    "6779": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days"
+    "6779": "/five-binaries-eclipses-changed-century#followup-an-puppis-has-a-third-star-in-373-days",
+    "6780": "/gaia-dr4-active-dwarf-velocity-bias",
+    "6781": "/wr-142a-velocities-124-day-orbit"
   },
   "verifications": {
     "jws059": [
