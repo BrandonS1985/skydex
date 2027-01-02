@@ -24054,6 +24054,10 @@
       "at": "2026-12-29T11:27:14Z",
       "sha": "923c671"
     },
+    "tic-256563947-period-correction/the-timing-errors-are-real-a-third-star": {
+      "at": "2027-01-02T11:25:49Z",
+      "sha": "8811cf0"
+    },
     "tic-259237597-eclipse-timing/eclipsing-star-seen-moving-against-the-giant": {
       "at": "2027-01-02T00:08:41Z",
       "sha": "9aa1bb4"
@@ -33406,7 +33410,10 @@
     "6786": "/rubies-uds-813015-oxygen-burst",
     "6787": "/desi-j175037-671717-euclid-double",
     "6788": "/j165855-southern-offset",
-    "6789": "/sdss5-dr20-84-changing-look-agns#followup-third-spectra-of-the-84"
+    "6789": "/sdss5-dr20-84-changing-look-agns#followup-third-spectra-of-the-84",
+    "6790": "/close-star-pairs-gaia-dr4-speeds-tess",
+    "6791": "/tic-256563947-period-correction#followup-the-timing-errors-are-real-a-third-star",
+    "6792": "/tic-198487336-eclipsing-binary#followup-a-third-body-bends-its-path"
   },
   "verifications": {
     "jws059": [
