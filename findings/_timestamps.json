@@ -3524,6 +3524,10 @@
       "at": "2027-01-01T20:29:32Z",
       "sha": "d7827b4"
     },
+    "eight-giant-planet-candidates-red-dwarfs": {
+      "at": "2027-01-02T14:00:27Z",
+      "sha": "f44a077"
+    },
     "eight-white-dwarfs-that-faded-or-dropped-gaia-ztf-decam": {
       "at": "2026-12-26T11:29:15Z",
       "sha": "0a01d63"
@@ -8827,6 +8831,10 @@
     "j1506-101-minute-dips": {
       "at": "2026-12-28T05:05:42Z",
       "sha": "6a1dc32"
+    },
+    "j1508-3733-radio-fading": {
+      "at": "2027-01-02T13:59:42Z",
+      "sha": "88c7edf"
     },
     "j1512-1843-radio-brightening": {
       "at": "2026-12-29T20:45:49Z",
@@ -33609,7 +33617,10 @@
     "6834": "/two-red-dwarfs-with-a-hidden-partner#followup-steady-beat-is-no-proof-but-the-color-helps",
     "6835": "/three-ultracompact-binaries-harvard-outbursts",
     "6836": "/j0440-2314-radio-brightening",
-    "6839": "/validated-planets-batch-018"
+    "6839": "/validated-planets-batch-018",
+    "6840": "/j1508-3733-radio-fading",
+    "6841": "/eight-giant-planet-candidates-red-dwarfs",
+    "6842": "/sfjc-archival-tnos"
   },
   "verifications": {
     "jws059": [
